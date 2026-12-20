@@ -178,10 +178,13 @@ class JobShieldModel:
             try:
                 import torch  # noqa: F401
                 from transformers import AutoModelForSequenceClassification, AutoTokenizer
-                if not (bert_klasoru / "model.safetensors").exists():
-                    raise FileNotFoundError(f"{bert_klasoru / 'model.safetensors'} bulunamadı")
-                self.bert_tok = AutoTokenizer.from_pretrained(str(bert_klasoru))
-                self.bert = AutoModelForSequenceClassification.from_pretrained(str(bert_klasoru)).eval()
+                if (bert_klasoru / "model.safetensors").exists():
+                    model_source = str(bert_klasoru)
+                else:
+                    model_source = "ccansunl/jobshield-distilbert"
+
+                self.bert_tok = AutoTokenizer.from_pretrained(model_source)
+                self.bert = AutoModelForSequenceClassification.from_pretrained(model_source).eval()
                 self.bert_hazir = True
             except Exception as h:
                 self.bert_hata = f"{type(h).__name__}: {h}"
