@@ -1,0 +1,98 @@
+[
+ {
+  "ad": "Örnek ilan 1",
+  "kume": "test",
+  "sira": 1248,
+  "durum": "Yakalanan sahte ilan",
+  "etiket": 1,
+  "alanlar": {
+   "title": "Part Time Job Work From Home, Daily Pay.",
+   "company_profile": "",
+   "description": "Part Time Job Work From Home, Daily Pay.Work Minimum 1-2 Hours Per Day Anytime.Won't Required Experience For This Job.You Can Earn $350 to $450 Everyday.Suitable For Both Male And Female.Totally Free To Join, Visit Here:-#URL_1e08499380b02eb73650d95cb71317582e70b55b5eeb4a23ec873c11442f38b0#",
+   "requirements": "Won't Required Experience For This Job.",
+   "benefits": "",
+   "salary_range": "",
+   "location": "US, CA, Los Angeles",
+   "employment_type": "Part-time",
+   "department": "",
+   "industry": "Outsourcing/Offshoring",
+   "function": "Other",
+   "required_experience": "Not Applicable",
+   "required_education": "Unspecified",
+   "has_company_logo": false,
+   "telecommuting": false,
+   "has_questions": false
+  },
+  "kayitli": {
+   "lr": 0.704042270767723,
+   "bert": 0.9995243549346924,
+   "skor": 0.8517833128512077,
+   "esik": 0.3,
+   "kaynak": "lr_son (model_dosyalari) + bert_test_skor.npy"
+  }
+ },
+ {
+  "ad": "Örnek ilan 2",
+  "kume": "test",
+  "sira": 497,
+  "durum": "Doğru tanınan gerçek ilan",
+  "etiket": 0,
+  "alanlar": {
+   "title": "Caregiver",
+   "company_profile": "\"Our mission to our clients is to preserve their independence, enhance their quality of life, promote health &amp; wellbeing and have them consider us a part of their family.\"",
+   "description": "We are looking for caring individuals that find it rewarding to enrich the quality of life for others.  Get on board with a company that believes that our clients and caregivers are the very heart of our business. This position may require personal care, light housekeeping, laundry, errands or grocery shopping, transporting clients to and from doctor’s appointments, and maintaining life quality for clients. Experience preferred. Hoyer trained a plus, but willing to train the right person. ",
+   "requirements": "",
+   "benefits": "Competitive CompensationMileage ReimbursementAdvancement Opportunities",
+   "salary_range": "",
+   "location": "US",
+   "employment_type": "",
+   "department": "",
+   "industry": "",
+   "function": "",
+   "required_experience": "",
+   "required_education": "",
+   "has_company_logo": true,
+   "telecommuting": false,
+   "has_questions": true
+  },
+  "kayitli": {
+   "lr": 0.005679737892884746,
+   "bert": 0.0009092752006836236,
+   "skor": 0.0032945065467841848,
+   "esik": 0.3,
+   "kaynak": "lr_son (model_dosyalari) + bert_test_skor.npy"
+  }
+ },
+ {
+  "ad": "Örnek ilan 3",
+  "kume": "test",
+  "sira": 2211,
+  "durum": "Kaçırılan sahte ilan",
+  "etiket": 1,
+  "alanlar": {
+   "title": "Urgent position for SQL BI Tester",
+   "company_profile": "",
+   "description": "SQL BI Tester Location: Redmond, WADuration: 6+ Months This is a typical SQL database &amp; ETL tester role that we have fulfilled in the past,",
+   "requirements": " Mandatory:Experience working in a waterfall SDLC projects in the area of Database and ETLStrong technical skills with Microsoft SQL Server Database and SSISStrong communications skillsExperience working in large enterprise environment working with multiple upstream and downstream system test teams to carry out system integration testingExperience with designing and creating test scenarios, test cases/scripts and executing",
+   "benefits": "",
+   "salary_range": "45-48",
+   "location": "US, WA, Redmond",
+   "employment_type": "Contract",
+   "department": "",
+   "industry": "Information Technology and Services",
+   "function": "Information Technology",
+   "required_experience": "Mid-Senior level",
+   "required_education": "Bachelor's Degree",
+   "has_company_logo": true,
+   "telecommuting": false,
+   "has_questions": true
+  },
+  "kayitli": {
+   "lr": 0.22641562030735732,
+   "bert": 0.03967602923512459,
+   "skor": 0.13304582477124094,
+   "esik": 0.3,
+   "kaynak": "lr_son (model_dosyalari) + bert_test_skor.npy"
+  }
+ }
+]

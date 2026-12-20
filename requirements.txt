@@ -1,0 +1,12 @@
+# Windows'ta torch'u önce CPU sürümüyle kurun (README, adım 4):
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+streamlit>=1.50
+scikit-learn==1.6.1
+pandas
+numpy
+scipy
+joblib
+transformers
+torch
+altair
+openpyxl
